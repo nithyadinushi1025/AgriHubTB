@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="AgriHubAdmin/AgriHubAdmin.csproj" Id="30f0227c-bbce-4607-8ec3-899e8ae686af" />
   <Project Path="AgriHubTB/AgriHubTB.csproj" />
 </Solution>
